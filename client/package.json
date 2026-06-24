@@ -1,0 +1,12 @@
+{
+  "name": "voice-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "React hook (useVoice) for the token-gated mediasoup voice SFU.",
+  "license": "Apache-2.0",
+  "peerDependencies": {
+    "mediasoup-client": "^3.7.0",
+    "react": ">=17"
+  }
+}

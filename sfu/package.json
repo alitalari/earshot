@@ -1,0 +1,19 @@
+{
+  "name": "voice-sfu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Token-gated mediasoup voice SFU — a per-room audio relay.",
+  "license": "Apache-2.0",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mediasoup": "~3.14.0",
+    "ws": "^8.18.0"
+  }
+}
