@@ -1,4 +1,4 @@
-# webrtc-voice-sfu
+# earshot — drop-in WebRTC voice rooms
 
 A small, self-hostable **voice-chat stack**: a token-gated **mediasoup SFU**
 (per-room audio relay) plus a React client hook. Drop low-latency group voice
@@ -92,7 +92,7 @@ Add one endpoint that authenticates the user and returns `{ url, token }` — se
 [`examples/token-endpoint.mjs`](examples/token-endpoint.mjs):
 
 ```js
-import { mintVoiceToken } from 'webrtc-voice-sfu/token.mjs'
+import { mintVoiceToken } from 'earshot/token.mjs'
 // ...after you've confirmed the user belongs in `roomId`:
 const token = mintVoiceToken({ roomId, playerId }, VOICE_SHARED_SECRET, 120_000)
 res.json({ url: 'wss://voice.example.com/ws', token })
@@ -101,7 +101,7 @@ res.json({ url: 'wss://voice.example.com/ws', token })
 ### 4. Your client: the hook
 
 ```tsx
-import { useVoice } from 'webrtc-voice-sfu/client/useVoice'
+import { useVoice } from 'earshot/client/useVoice'
 
 const voice = useVoice({
   enabled,                                   // your app decides when voice is on
